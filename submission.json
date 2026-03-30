@@ -1,7 +1,6 @@
 {
-  "prompt": "Surreal fluid landscape: massive dark blobs dominate tiny light wisps in every local cluster, but distant view reveals light wisps multiplying into tidal wave overwhelming blobs, impossible scale reversal, uncanny spatial contradiction, dreamlike, --ar 3:2 --v 6.1 --style raw
---no text, charts, people, grids",
+  "prompt": "Surreal fluid landscape: massive dark blobs dominate tiny light wisps in every local cluster, but distant view reveals light wisps multiplying into tidal wave overwhelming blobs, impossible scale reversal, uncanny spatial contradiction, dreamlike, --ar 3:2 --v 6.1 --style raw --no text, charts, people, grids",
   "model": "Midjourney v6.1",
   "paradox": "Simpson's Paradox",
-  "visual_logic": "Heavy forms rule local clusters; globally, light forms reverse via sheer number."
+  "visual_logic": "Local: dark crushes light; Global: light multiplicity reverses via tidal overwhelm."
 }
